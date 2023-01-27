@@ -29,6 +29,18 @@ A primeira é uma senha de no mínimo oito caracteres que serve para desbloquear
 
 Na tela seguinte, o Metamask irá nos apresentar um vídeo explicando o que é a frase de recuperação. Veja este vídeo para entender melhor. 
 
+![image](https://user-images.githubusercontent.com/79549809/215097680-0918bd4e-9aea-4b7b-a41d-ae3092d7ad47.png)
 
+A frase de recuperação, ou frase de backup, é um conjunto de palavras que utilizamos para nos conectar a nossa carteira, independente do dispositivo que estamos usando, ao contrário da senha anterior que serve apenas para desbloquear o app.
+
+Guarde essa frase de maneira offline para, caso seus aparelhos sejam invadidos, você não ser vítima de hackers que podem querer roubar suas criptomoedas. Preferencialmente, guarde em um local que só você tem acesso. 
+
+![image](https://user-images.githubusercontent.com/79549809/215097746-ecc56efa-9aa7-4ecb-a542-b767e02b948a.png)
+
+Após gravar ou anotar a sua frase em um local seguro, organize as palavras na ordem gerada. O MetaMask irá cobrar uma etapa de confirmação, para garantir que você anotou sua frase de recuperação.
+
+![image](https://user-images.githubusercontent.com/79549809/215097943-19d3670d-ce24-452c-a4a3-bf2cd737aa14.png)
+
+E pronto! Você agora já faz parte da web.
 
 
