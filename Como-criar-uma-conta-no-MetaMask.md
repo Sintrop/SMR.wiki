@@ -1,0 +1,34 @@
+Para interagir com nossos contratos, é necessário ter uma carteira da Rede Ethereum e o provedor mais popular é o MetaMask. Esse tutorial vai te ensinar o passo-a-passo para você criar sua carteira e começar a interagir com o Sistema.
+
+## Informações prévias importantes
+
+A tecnologia da blockchain tem um dos seus pilares a criptografia assimétrica para gerenciamento de chaves privadas e carteiras. Você não precisa entender a parte técnica, o que você precisa entender é que criar uma carteira/wallet é semelhante ao processo de abertura de uma conta no banco, porém na web3 e de forma descentralizada.
+
+Ao criar sua conta, você terá o controle da sua chave privada/seedPhrase e essa senha controla a carteira. A regra é simples: Se você possui a chave privada, é sua carteira. Se não a possui, não é sua carteira. Portanto NUNCA compartilhe essa senha com ninguém, toda e qualquer pessoa que tiver acesso a ela controlará todos os fundos disponíveis e poderá enviá-los para outro endereço. E como estamos na web3, não existe organizações centrais que você possa reclamar se perder a sua senha. Portanto anote-a muito bem e nunca a mostre para ninguém.
+
+## Tutorial de criação de conta/carteira no MetaMask
+
+### Baixando a extensão
+![image](https://user-images.githubusercontent.com/79549809/215096508-d6939a68-dc18-4ccd-9f8b-d80b36c54dc6.png)
+
+Vá até a loja de extensões do seu navegador e faça a instalação do MetaMask. Fique atento para apenas instalar a extensão com o nome correto, com o selo azul de verificação e do site metamask.io
+
+Nunca baixe nenhuma extensão sem ser da fonte original confiável.
+
+### Importe ou cria uma nova conta
+![image](https://user-images.githubusercontent.com/79549809/215096960-1db0cf42-96a2-4022-9202-0657346698bf.png)
+
+Após a instalação, o MetaMask irá perguntar se você deseja importar uma conta ou criar uma do zero. Caso já tenha uma, poderá importá-la nessa parte. Caso contrário, crie em criar uma carteira.
+
+### Criação da senha
+Muita atenção aqui! Agora entraremos em uma das partes mais importantes do tutorial: suas senhas. No Metamask existem dois tipos: uma para acessar o aplicativo e outra para acessar a carteira. Vamos entender.
+
+A primeira é uma senha de no mínimo oito caracteres que serve para desbloquear o aplicativo sempre que você for utilizá-lo. Crie uma senha segura.
+
+![image](https://user-images.githubusercontent.com/79549809/215097246-22ca20d1-a79e-4ea0-bc3c-ede194f17a53.png)
+
+Na tela seguinte, o Metamask irá nos apresentar um vídeo explicando o que é a frase de recuperação. Veja este vídeo para entender melhor. 
+
+
+
+
