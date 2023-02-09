@@ -6,7 +6,9 @@ A Goerli é uma rede de testes que simula a rede principal, portanto pra fazer u
 
 ## Como conseguir faucets
 
-Para conseguir os faucets é muito fácil. 
+Para conseguir os faucets é muito fácil. Antes de iniciar você precisa ter criado uma conta no MetaMask e ter acesso a uma carteira. Caso ainda não tenha feito, segue o link do tutorial:
+
+https://github.com/Sintrop/SMR/wiki/Como-conseguir-goerliETH-para-realizar-transa%C3%A7%C3%B5es-na-v3
 
 Primeiro acesse esse link:
 
