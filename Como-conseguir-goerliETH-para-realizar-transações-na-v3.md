@@ -1,8 +1,14 @@
+### Introdução
+
 A Goerli é uma rede de testes que simula a rede principal do Ethereum. Para realizar qualquer transação na blockchain do Ethereum é preciso pagar uma taxa em Ether (ETH) para a infraestrutura computacional descentralizada que roda o Sistema. Essa taxa é paga para o Ethereum e não para a Sintrop.
 
 A Goerli é uma rede de testes que simula a rede principal, portanto pra fazer uma transação é preciso ter goerliETH, que seria o equivalente a ter Ether nessa rede de testes porém como uma 'faucet' ou um token de mentira. Não é necessário pagar nada para rodar o sistema na Goerli, apenas seria necessário na rede principal.
 
-Para conseguir os faucets é muito fácil. Primeiro acesse esse link:
+## Como conseguir faucets
+
+Para conseguir os faucets é muito fácil. 
+
+Primeiro acesse esse link:
 
 https://goerlifaucet.com/
 
